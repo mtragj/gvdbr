@@ -235,6 +235,10 @@ socialmedia:
 sass:
     sass_dir : _sass
     style    : :compressed
+    # The bundled Foundation 5 code uses syntax that Dart Sass 3.0 will remove.
+    # Silenced because Gemfile.lock pins Sass 1.x; fix these before moving to 3.0.
+    quiet_deps: true
+    silence_deprecations: ["import", "global-builtin", "color-functions", "if-function"]
 
 
 #       ___                __      __  _
