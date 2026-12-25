@@ -1,13 +1,17 @@
 ---
 layout: page-fullwidth
-title: "2026 Activities"
+title: "Activities"
 subheadline:
-teaser: "Weekend activity schedule for the 2026 Rally - including our Saturday night door prize drawing for a GASGAS e-bike! Check back for updates!"
+teaser: "Activities for the 2027 Rally (October 15th - 17th) are still being planned. Check back for updates!"
 header:
   image_fullwidth: singletrack_plains_header.png
 permalink: "/activities/"
 ---
 <!--more-->
+
+<div class="panel radius">
+  <p style="margin: 0;">The schedule and door prizes below are from <strong>last year's rally (October 16th - 18th, 2026)</strong>, to give you an idea of what the weekend is like. Times, activities, and prizes for 2027 may change.</p>
+</div>
 
 <div style="margin: 18px 0; padding: 12px 14px; background: #f3f4f6; border-radius: 6px;">
   <p style="margin: 0 0 6px; font-weight: 700;">Event Location</p>
@@ -22,8 +26,15 @@ permalink: "/activities/"
   padding: 0 20px;
 }
 
+/* Section title */
+.activity-section > h2 {
+  margin: 28px 0 0;
+  font-size: 30px;
+  text-align: center;
+}
+
 /* Day title */
-.activity-section h2 {
+.activity-section > h3 {
   margin: 28px 0 12px;
   font-size: 22px;
   text-align: center;
@@ -90,7 +101,9 @@ permalink: "/activities/"
 </style>
 
 <div class="activity-section">
-  <h2>Friday</h2>
+  <h2>Last Year's Schedule (2026)</h2>
+
+  <h3>Friday</h3>
   <table class="schedule-table" aria-describedby="friday-schedule">
     <thead>
       <tr>
@@ -134,7 +147,7 @@ permalink: "/activities/"
     </tbody>
   </table>
 
-  <h2>Saturday</h2>
+  <h3>Saturday</h3>
   <table class="schedule-table" aria-describedby="saturday-schedule">
     <thead>
       <tr>
@@ -161,7 +174,7 @@ permalink: "/activities/"
       </tr>
       <tr style="background: #fdf1f1;">
         <td class="time">6PM</td>
-        <td><strong><a href="#door-prizes">Door Prize Drawing</a></strong> - win a GASGAS e-bike! Must be present to win</td>
+        <td><strong><a href="#door-prizes">Door Prize Drawing</a></strong> - GASGAS e-bike grand prize</td>
       </tr>
       <tr>
         <td class="time">6PM - 8PM</td>
@@ -170,7 +183,7 @@ permalink: "/activities/"
     </tbody>
   </table>
 
-  <h2>Sunday</h2>
+  <h3>Sunday</h3>
   <table class="schedule-table" aria-describedby="sunday-schedule">
     <thead>
       <tr>
@@ -190,6 +203,5 @@ permalink: "/activities/"
     </tbody>
   </table>
 
-  {% assign register_url = site.url | append: site.baseurl | append: "/register/" %}
-  {% include door_prizes cta_url=register_url %}
+  {% include door_prizes %}
 </div>
