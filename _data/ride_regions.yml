@@ -1,0 +1,20 @@
+# Regions shown in the home page "Find Your Ride" section, in display order.
+# `id` matches the category used in ride posts and the /rides/<id>/ page.
+# `text` is a one-sentence feel for the region, keep it short.
+- id: north_desert
+  title: North Desert
+  text: Flowing singletrack, big climbs, and rugged canyons below the Book Cliffs.
+  image: ride_areas/thumbs/nDesert.jpg
+- id: rabbit_valley
+  title: Rabbit Valley
+  text: Sandy washes, slickrock, and winding singletrack with river valley views.
+  image: ride_areas/thumbs/rabbit_valley.jpg
+- id: bangs_canyon
+  title: Bangs Canyon
+  text: Technical, rocky, and exposed trails near Colorado National Monument.
+  image: ride_areas/thumbs/bangs_cover_image.jpg
+# GJ Desert left off the home page for now, uncomment to bring back
+# - id: gj_desert
+#   title: GJ Desert
+#   text: Wide-open two-track, fun washes, and ridgelines with big valley views.
+#   image: ride_areas/thumbs/gj_desert.jpg

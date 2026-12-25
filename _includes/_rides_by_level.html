@@ -1,0 +1,28 @@
+{% comment %}
+*  Lists one region's rides grouped under skill level headings.
+*  Usage: include _rides_by_level.html region='north_desert'
+*  Each heading has the level id as its anchor (e.g. #easy), linked from the home page.
+{% endcomment %}
+{% assign region_id = include.region %}
+{% assign region_rides = site.categories.rides | where_exp: "post", "post.categories contains region_id" %}
+{% for level in site.data.ride_levels %}
+{% assign level_rides = region_rides | where_exp: "post", "post.categories contains level.id" %}
+{% if level_rides.size > 0 %}
+  <h2 id="{{ level.id }}" class="ride-level-heading">{{ level.title }}</h2>
+  {% for post in level_rides %}
+  <div class="row">
+    <div class="small-12 columns b60">
+      <p class="subheadline"><span class="subheader">{{ post.ride.difficulty | default: level.title }}{% if post.ride.distance %} &middot; {{ post.ride.distance }}{% endif %}</span>{% if post.subheadline %} – {{ post.subheadline }}{% endif %}</p>
+      <h3><a href="{{ site.url }}{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h3>
+      <p>
+        {% if post.image.thumb %}<a href="{{ site.url }}{{ site.baseurl }}{{ post.url }}" title="{{ post.title | escape_once }}"><img src="{{ site.urlimg }}{{ post.image.thumb }}" class="alignleft" width="150" height="150" alt="{{ post.title | escape_once }}"></a>{% endif %}
+
+        {% if post.meta_description %}{{ post.meta_description | strip_html | escape }}{% elsif post.teaser %}{{ post.teaser | strip_html | escape }}{% endif %}
+
+        <a href="{{ site.url }}{{ site.baseurl }}{{ post.url }}" title="{{ site.data.language.read }} {{ post.title | escape_once }}"><strong>{{ site.data.language.read_more }}</strong></a>
+      </p>
+    </div><!-- /.small-12.columns -->
+  </div><!-- /.row -->
+  {% endfor %}
+{% endif %}
+{% endfor %}
