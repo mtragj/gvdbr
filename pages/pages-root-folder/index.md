@@ -8,16 +8,23 @@ layout: frontpage
 header:
   image_fullwidth: sarlacc_scenic_st_wide.jpg
 widget1:
-  title: "Ride with Us!<br> October 16th - 18th, 2026"
+  title: "Ride with Us!<br> October 15th - 17th, 2027"
   url: '/rides/'
   image: gvdbr_logo_271_168.png
-  text: 'The Grand Valley Dirt Bike Rally will return in 2026, put on by the MTRA! We will be offering guided rides in 3 different areas with a variety of lengths and difficulties as well as an event area with exciting activities.'
+  text: 'The Grand Valley Dirt Bike Rally will return in 2027, put on by the MTRA! We will be offering guided rides in 3 different areas with a variety of lengths and difficulties as well as an event area with exciting activities.'
 
 widget2:
-  title: "Win a GASGAS E&#8209;Bike!"
-  url: '/register/#door-prizes'
-  image: gasgas_moto1_ebike_271_220.png
-  text: 'Every ride you sign up for is an entry to win a 2024 GASGAS Moto 1 E-Bike ($2,599 MSRP) from Teddy Morse&#39;s Grand Junction Powersports or a $250 Klim gift card! Drawing is Saturday at 6 PM - must be present to win.'
+  title: "Registration Opens Soon"
+  url: '/register/'
+  image: gvdbr_group_ride_271_203.jpg
+  text: 'Registration for the 2027 rally isn&#39;t open yet. Check back soon for the signup link, and see the register page for waiver, fee, and bike requirements.'
+
+# 2026 door prize widget, restore when the 2027 prizes are set
+# widget2:
+#   title: "Win a GASGAS E&#8209;Bike!"
+#   url: '/register/#door-prizes'
+#   image: gasgas_moto1_ebike_271_220.png
+#   text: 'Every ride you sign up for is an entry to win a 2024 GASGAS Moto 1 E-Bike ($2,599 MSRP) from Teddy Morse&#39;s Grand Junction Powersports or a $250 Klim gift card! Drawing is Saturday at 6 PM - must be present to win.'
 
 # widget2:
 #   title: "Why use this theme?"
@@ -42,7 +49,7 @@ widget3:
 #
 callforaction:
   url: '/register/'
-  text: Registration for the 2026 GVDBR!
+  text: 2027 Registration Opens Soon
   style: alert
 permalink: /index.html
 #
