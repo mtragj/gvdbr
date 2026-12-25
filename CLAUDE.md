@@ -135,3 +135,11 @@ Name files descriptively with dimensions: `descriptive_name_1024_768.jpg`, `desc
 ## Deployment
 
 Automatic via GitHub Actions on push to `main`. The workflow builds Jekyll with an empty baseurl (the site is served at the root of the custom domain) and deploys to GitHub Pages. The root `CNAME` file tells GitHub Pages to serve the site at `grandvalleydirtbikerally.com`.
+
+## Work Log
+
+Volunteer time on this site is tracked for annual reporting. When work reaches a
+stopping point (a PR is opened or merged, or the user is wrapping up), use the
+`log-site-work` skill if it is available. It suggests an hours estimate and must
+get the user's confirmation before logging anything. Offer once per piece of work,
+and skip it for quick questions. If the skill isn't available, ignore this section.
