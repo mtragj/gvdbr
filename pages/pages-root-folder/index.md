@@ -51,6 +51,13 @@ callforaction:
   url: '/register/'
   text: 2027 Registration Opens Soon
   style: alert
+#
+# "Find Your Ride" section: rides by region and skill level.
+# Update the text once the 2027 rides are posted.
+#
+rides:
+  title: Find Your Ride
+  text: 'These are the guided rides from last year&#39;s rally (2026), to give you an idea of what to expect. Rides for 2027 may change.'
 permalink: /index.html
 #
 # This is a nasty hack to make the navigation highlight

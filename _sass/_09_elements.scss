@@ -160,3 +160,43 @@ img.lazy {
     margin-top: -50px;
   }
 }
+
+
+
+/* Ride finder (home page) and ride level headings (region pages)
+------------------------------------------------------------------- */
+
+.ride-finder-regions {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 1.5rem;
+	margin: 0;
+	list-style: none;
+
+	img {
+		width: 100%;
+		height: 200px;
+		object-fit: cover;
+	}
+	h3 { margin: .6rem 0 0; }
+}
+
+.ride-finder-text { margin-bottom: .5rem; }
+
+.ride-finder-count {
+	margin: 0;
+	font-weight: bold;
+}
+
+.ride-finder-levels {
+	margin: 0;
+	list-style: none;
+}
+
+// Keep the sticky top bar from covering headings linked by anchor
+.ride-level-heading {
+	margin-top: 0;
+	margin-bottom: 1.5rem;
+	border-bottom: 1px solid #ccc;
+	scroll-margin-top: 100px;
+}

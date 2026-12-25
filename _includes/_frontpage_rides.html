@@ -1,0 +1,39 @@
+{% comment %}
+*  Home page "Find Your Ride" section: rides by region and by skill level.
+*  Regions and levels come from _data/ride_regions.yml and _data/ride_levels.yml,
+*  counts from the ride posts' categories.
+{% endcomment %}
+{% capture base %}{{ site.url }}{{ site.baseurl }}{% endcapture %}
+<div class="row t30 ride-finder">
+  <div class="small-12 columns">
+    <h2>{{ page.rides.title }}</h2>
+    {% if page.rides.text %}<p>{{ page.rides.text }}</p>{% endif %}
+  </div>
+  <div class="small-12 columns">
+    <ul class="ride-finder-regions">
+      {% for region in site.data.ride_regions %}
+      {% assign region_rides = site.categories.rides | where_exp: "post", "post.categories contains region.id" %}
+      <li>
+        <a href="{{ base }}/rides/{{ region.id }}/"><img src="{{ site.urlimg }}{{ region.image }}" alt="{{ region.title }}"></a>
+        <h3 class="font-size-h4"><a href="{{ base }}/rides/{{ region.id }}/">{{ region.title }}</a></h3>
+        {% if region.text %}<p class="ride-finder-text">{{ region.text }}</p>{% endif %}
+        <p class="ride-finder-count">{{ region_rides.size }} {% if region_rides.size == 1 %}ride{% else %}rides{% endif %}</p>
+        <ul class="ride-finder-levels">
+          {% for level in site.data.ride_levels %}
+          {% assign level_rides = region_rides | where_exp: "post", "post.categories contains level.id" %}
+          {% if level_rides.size > 0 %}<li><a href="{{ base }}/rides/{{ region.id }}/#{{ level.id }}">{{ level.title }} ({{ level_rides.size }})</a></li>{% endif %}
+          {% endfor %}
+        </ul>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="small-12 columns text-center t30 b60">
+    <h3 class="font-size-h4">Or pick by skill level</h3>
+    {% for level in site.data.ride_levels %}
+    {% assign level_rides = site.categories.rides | where_exp: "post", "post.categories contains level.id" %}
+    {% if level_rides.size > 0 %}<a class="button radius" href="{{ base }}/rides/{{ level.id }}/">{{ level.title }} ({{ level_rides.size }})</a>{% endif %}
+    {% endfor %}
+    <p><a href="{{ base }}/rides/"><strong>About the regions and skill levels ›</strong></a></p>
+  </div>
+</div><!-- /.row -->

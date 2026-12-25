@@ -1,0 +1,10 @@
+# Skill levels, in display order. `id` matches the category used in ride posts.
+# Levels with no rides are hidden automatically on the home page and region pages.
+- id: easy
+  title: Easy
+- id: intermediate
+  title: Intermediate
+- id: advanced
+  title: Advanced
+- id: expert
+  title: Expert
