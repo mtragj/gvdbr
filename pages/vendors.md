@@ -2,12 +2,16 @@
 layout: page-fullwidth
 title: "Sponsors"
 subheadline:
-teaser: "Thank you to the businesses that make the 2026 Grand Valley Dirt Bike Rally possible."
+teaser: "Sponsors for the 2027 Rally (October 15th - 17th) are still being finalized. Check back for updates!"
 header:
   image_fullwidth: singletrack_plains_header.png
 permalink: "/sponsors/"
 ---
 <!--more-->
+
+<div class="panel radius">
+  <p style="margin: 0;">The sponsors below are from <strong>last year's rally (October 16th - 18th, 2026)</strong>. Thank you to all of the businesses that made it possible!</p>
+</div>
 
 <style>
 /* Tier heading */
@@ -80,6 +84,8 @@ Platinum sponsor: none yet for 2026. Remove the comment tags and fill in when on
   </div>
 </div>
 {% endcomment %}
+
+<h2 style="text-align: center;">Last Year's Sponsors (2026)</h2>
 
 <h2 class="sponsor-tier-title gold">Gold Sponsors</h2>
 <div class="sponsor-row">
